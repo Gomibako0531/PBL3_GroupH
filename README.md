@@ -6,10 +6,8 @@
 
 ---
 
-## デモ・スクリーンショット / Demo & Screenshots
+## ドキュメント / Documentation
 
-<!-- モバイルアプリの画面や識別結果のスクリーンショット、または発表ポスター画像をここに配置してください -->
-<!-- Place your mobile app screenshots, identification UI, or presentation poster here -->
 - [プロジェクトドキュメントサイト / Project Documentation Website](https://xknt21.github.io/)
 
 ---
